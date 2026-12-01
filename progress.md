@@ -1,6 +1,6 @@
 # Project Progress: CodeMap
 
-## Week 1: [Insert Today's Date]
+## Week 1
 **Completed:**
 - Group 08 allocated Project 2: CodeMap.
 - Repository initialized and project proposal drafted (`docs/proposal.md`).
